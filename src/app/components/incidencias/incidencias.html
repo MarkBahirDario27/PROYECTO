@@ -1,0 +1,44 @@
+<div class="incidencias-wrapper">
+  <div class="incidencias-card">
+    <header class="incidencias-header">
+      <h1>UPS ! GESTION DE INCIDENCIAS 😟</h1>
+      <p>En que podemos mejorar?</p>
+    </header>
+
+    <div class="incidencias-body">
+      <div class="perfil-section">
+        <div class="avatar-placeholder">👤</div>
+        <div class="user-data">
+          <p>Nombre: <strong>Mark Bahir Dario</strong></p>
+          <p>Email: <strong>markbahirdario@gmail.com</strong></p>
+        </div>
+      </div>
+
+      <div class="form-grid">
+        <div class="input-group">
+          <label>Asunto:</label>
+          <input type="text" placeholder="Escribe el motivo...">
+        </div>
+
+        <div class="input-group">
+          <label>Hora:</label>
+          <input type="text" placeholder="00:00">
+        </div>
+
+        <div class="input-group">
+          <label>Personal a cargo:</label>
+          <input type="text" placeholder="Nombre del recepcionista">
+        </div>
+
+        <div class="input-group full-width">
+          <label>Descripción del problema:</label>
+          <textarea rows="4"></textarea>
+        </div>
+      </div>
+
+      <button class="btn-enviar" (click)="enviarIncidencia()">
+        ✔️ ENVIAR INCIDENCIAS
+      </button>
+    </div>
+  </div>
+</div>

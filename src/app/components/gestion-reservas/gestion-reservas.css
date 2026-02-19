@@ -1,0 +1,53 @@
+.reservas-container {
+  max-width: 800px;
+  margin: 20px auto;
+  border: 1px solid #333;
+  background: #fff;
+}
+
+.header-gris {
+  background: #ccc;
+  text-align: center;
+  padding: 5px;
+  border-bottom: 1px solid #333;
+}
+
+.lista-reservas { padding: 20px; }
+
+.reserva-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #333;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.btn-cancelar, .btn-volver, .btn-confirmar {
+  border: 1px solid #333;
+  padding: 5px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #eee;
+}
+
+.confirmar-cancelacion {
+  border-top: 2px solid #333;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.detalle-baja {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.input-motivo {
+  width: 100%;
+  margin-bottom: 10px;
+  border: 1px solid #333;
+  padding: 5px;
+}
+
+.botones { display: flex; gap: 10px; }

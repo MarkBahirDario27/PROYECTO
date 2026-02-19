@@ -1,0 +1,76 @@
+.pago-container {
+  max-width: 700px;
+  margin: 30px auto;
+  border: 1px solid #333;
+  background: #fff;
+}
+
+.header-pago {
+  background: #ccc;
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #333;
+}
+
+.resumen-box {
+  margin: 20px;
+  border: 1px solid #333;
+}
+
+.resumen-header {
+  background: #a2c4f9; /* Color azul del wireframe */
+  padding: 10px;
+  font-weight: bold;
+  border-bottom: 1px solid #333;
+}
+
+.resumen-content {
+  padding: 15px;
+  min-height: 100px;
+}
+
+.total {
+  text-align: right;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.form-pago {
+  padding: 20px;
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.input-group input, .input-group select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #333;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.btn-pagar {
+  display: block;
+  width: 150px;
+  margin: 20px auto 0;
+  padding: 10px;
+  background: white;
+  border: 1px solid #333;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-pagar:hover { background: #eee; }

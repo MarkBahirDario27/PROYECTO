@@ -1,0 +1,29 @@
+<div class="detalles-container">
+  <header class="back-nav">
+    <button class="btn-back" routerLink="/buscar">←</button>
+    <h1>VER DETALLES DEL ALOJAMIENTO</h1>
+  </header>
+
+  <div class="content-layout">
+    <div class="gallery-wrapper">
+      <div class="main-image">
+        <img src="https://via.placeholder.com/400" alt="Habitación principal">
+      </div>
+      <div class="thumbnails">
+        <div class="thumb" *ngFor="let i of [1,2,3,4]">
+          <img src="https://via.placeholder.com/100" alt="Vista">
+        </div>
+        <div class="scroll-arrow">∨</div>
+      </div>
+    </div>
+
+    <div class="info-section">
+      <h2>Habitación</h2>
+      <p class="description">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor 
+        incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis 
+        nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+      </p>
+    </div>
+  </div>
+</div>

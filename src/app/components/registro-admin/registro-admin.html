@@ -1,0 +1,45 @@
+<div class="admin-reg-container">
+  <header class="admin-reg-header">
+    <div class="user-profile">
+      <span>Jesus Admin</span>
+      <div class="user-icon">👤</div>
+    </div>
+  </header>
+
+  <div class="form-content">
+    <h2>Registro de Usuarios</h2>
+    
+    <div class="main-layout">
+      <div class="inputs-column">
+        <div class="field"><label>Nombres:</label><input type="text"></div>
+        <div class="field"><label>Apellidos:</label><input type="text"></div>
+        <div class="field"><label>DNI:</label><input type="text"></div>
+        <div class="field"><label>Dirección:</label><input type="text"></div>
+        <div class="field"><label>Correo:</label><input type="email"></div>
+        <div class="field"><label>Usuario:</label><input type="text"></div>
+        <div class="field"><label>Contraseña:</label><input type="password"></div>
+        <div class="field"><label>Repetir Contraseña:</label><input type="password"></div>
+      </div>
+
+      <div class="settings-column">
+        <div class="status-toggle">
+          <span>Estado</span>
+          <div class="toggle-switch"></div>
+        </div>
+
+        <div class="role-box">
+          <h3>Tipo de Usuario</h3>
+          <label><input type="radio" name="role" checked> Proveedor</label>
+          <label><input type="radio" name="role"> Agente Turístico</label>
+          <label><input type="radio" name="role"> Cliente</label>
+          <label><input type="radio" name="role"> Soporte</label>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-actions">
+      <button class="btn-siguiente" (click)="irSiguiente()">Siguiente</button>
+      <button (click)="verDetalles()">Detalles</button>
+    </div>
+  </div>
+</div>

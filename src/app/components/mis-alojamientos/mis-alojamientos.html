@@ -1,0 +1,41 @@
+<div class="gestion-container">
+  <header class="header-gris">
+    <h1>Mis Alojamientos</h1>
+  </header>
+
+  <div class="content-box">
+    <h2>Mis Alojamientos:</h2>
+    
+    <ul class="lista-hoteles">
+      <li>Hotel Luna</li>
+      <li>La Posada del Arte</li>
+      <li>Hotel Natura</li>
+    </ul>
+
+    <div class="editor-section">
+      <div class="calendar-placeholder">
+        <div class="cal-header">< FEBRERO 2026 ></div>
+        <div class="cal-grid">
+          <div class="day-head" *ngFor="let d of ['S','M','T','W','T','F','S']">{{d}}</div>
+          <div class="day" *ngFor="let n of [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28]">
+            {{n}}
+          </div>
+        </div>
+      </div>
+
+      <div class="form-editar">
+        <div class="input-row">
+          <label>Precio por noche:</label>
+          <input type="text" class="input-corto">
+        </div>
+        
+        <div class="check-row">
+          <input type="checkbox" id="disponible">
+          <label for="disponible">Disponible</label>
+        </div>
+
+        <button class="btn-guardar">Guardar Cambios</button>
+      </div>
+    </div>
+  </div>
+</div>

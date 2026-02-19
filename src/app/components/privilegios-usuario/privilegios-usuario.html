@@ -1,0 +1,66 @@
+<div class="privilegios-container">
+  <header class="admin-header">
+    <div class="user-info">
+      <span>Jesus Admin</span>
+      <span class="icon">👤</span>
+    </div>
+  </header>
+
+  <div class="content">
+    <h2>Privilegios del Usuario</h2>
+    
+    <div class="scroll-box">
+      <div class="privilegio-item">
+        <input type="checkbox" id="p1">
+        <label for="p1">
+          <strong>Registro/Login</strong>
+          <p>Permite al usuario acceder al sistema y registrarse.</p>
+        </label>
+      </div>
+
+      <div class="privilegio-item">
+        <input type="checkbox" id="p2" checked>
+        <label for="p2">
+          <strong>Gestionar Alojamiento</strong>
+          <p>Permite editar precios y disponibilidad de hoteles.</p>
+        </label>
+      </div>
+
+      <div class="privilegio-item">
+        <input type="checkbox" id="p3" checked>
+        <label for="p3">
+          <strong>Registrar Reserva</strong>
+          <p>Permite crear nuevas reservas manualmente.</p>
+        </label>
+      </div>
+
+      <div class="privilegio-item">
+        <input type="checkbox" id="p4" checked>
+        <label for="p4">
+          <strong>Cancelar Reserva</strong>
+          <p>Permite anular estancias programadas.</p>
+        </label>
+      </div>
+
+      <div class="privilegio-item">
+        <input type="checkbox" id="p5" checked>
+        <label for="p5">
+          <strong>Gestionar Disponibilidad</strong>
+          <p>Acceso al calendario maestro de ocupación.</p>
+        </label>
+      </div>
+
+      <div class="privilegio-item">
+        <input type="checkbox" id="p6">
+        <label for="p6">
+          <strong>Modificar Usuario</strong>
+          <p>Permite editar perfiles de otros trabajadores.</p>
+        </label>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button class="btn-registrar" (click)="finalizar()">Registrar</button>
+    </div>
+  </div>
+</div>

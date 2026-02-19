@@ -1,0 +1,66 @@
+<div class="main-container">
+  <header class="admin-header">
+    <h1>Mis Alojamientos</h1>
+  </header>
+
+  <section class="table-section">
+    <table>
+      <thead>
+        <tr>
+          <th>Alojamiento</th>
+          <th>Destino</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Hotel Luna</td>
+          <td>Playa</td>
+          <td><button class="btn-edit">Editar</button></td>
+        </tr>
+        <tr>
+          <td>La Posada del Arte</td>
+          <td>Montaña</td>
+          <td><button class="btn-edit">Editar</button></td>
+        </tr>
+        <tr>
+          <td>Hotel Natura</td>
+          <td>Ciudad</td>
+          <td><button class="btn-edit">Editar</button></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="calendar-section">
+    <div class="calendar-header">
+      <button>◀</button> JANUARY 2026 <button>▶</button>
+    </div>
+    
+    <div class="horizontal-calendar">
+      <div class="calendar-row header-days">
+        <div class="day-cell">S</div><div class="day-cell">M</div><div class="day-cell">T</div>
+        <div class="day-cell">W</div><div class="day-cell">T</div><div class="day-cell">F</div>
+        <div class="day-cell">S</div>
+      </div>
+      <div class="calendar-row days-numbers">
+        <div class="day-cell" *ngFor="let d of [1,2,3,4,5,6,7]">
+          <span>{{d}}</span>
+          <input type="checkbox" id="d{{d}}">
+          <label for="d{{d}}">Disponible</label>
+        </div>
+      </div>
+      <div class="calendar-row days-numbers">
+        <div class="day-cell" *ngFor="let d of [8,9,10,11,12,13,14]">
+          <span>{{d}}</span>
+          <input type="checkbox" id="d{{d}}">
+          <label for="d{{d}}">Disponible</label>
+        </div>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button class="btn-save">Guardar Cambios</button>
+    </div>
+  </section>
+</div>

@@ -1,0 +1,17 @@
+/* src/styles.css */
+:root {
+  --primary-color: #2c3e50; /* Azul oscuro elegante */
+  --accent-color: #3498db;  /* Azul aventura */
+  --bg-light: #f4f7f6;
+  --white: #ffffff;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-light);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}

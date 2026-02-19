@@ -1,0 +1,71 @@
+.gestion-container {
+  max-width: 800px;
+  margin: 20px auto;
+  border: 1px solid #333;
+  background: #fff;
+}
+
+.header-gris {
+  background: #ccc;
+  text-align: center;
+  padding: 10px;
+  border-bottom: 1px solid #333;
+}
+
+.content-box { padding: 30px; }
+
+.lista-hoteles {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 40px;
+}
+
+.lista-hoteles li {
+  padding: 10px 0;
+  border-bottom: 1px solid #333;
+  font-weight: 500;
+}
+
+.editor-section {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+/* Estilo simple para el calendario */
+.calendar-placeholder {
+  border: 1px solid #333;
+  padding: 10px;
+  width: 250px;
+}
+
+.cal-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  font-size: 0.8rem;
+}
+
+.day-head { font-weight: bold; border-bottom: 1px solid #eee; }
+.day { padding: 5px; border: 0.5px solid #f0f0f0; }
+
+.form-editar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.input-corto {
+  width: 100px;
+  border: 1px solid #333;
+  padding: 5px;
+}
+
+.btn-guardar {
+  background: #ccc;
+  border: 1px solid #333;
+  padding: 10px 20px;
+  border-radius: 15px;
+  cursor: pointer;
+  font-weight: bold;
+}

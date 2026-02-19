@@ -1,0 +1,63 @@
+.reservas-container {
+  max-width: 900px;
+  margin: 10px auto;
+  padding: 20px;
+  background: white;
+  border: 1px solid #ccc;
+}
+
+.user-header {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 20px;
+}
+
+.user-info { display: flex; align-items: center; gap: 10px; font-weight: bold; }
+
+.main-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 30px;
+}
+
+.info-card {
+  border: 1px solid #333;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+
+.icons-row { font-size: 1.5rem; display: flex; gap: 15px; }
+
+.text-description { font-size: 0.8rem; margin: 15px 0; }
+
+.actions { display: flex; flex-direction: column; gap: 10px; margin-bottom: 20px; }
+.action-link {
+  background: none;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  font-weight: bold;
+}
+.text-danger { color: #333; }
+
+.main-img-placeholder img {
+  width: 100%;
+  height: 300px;
+  border: 1px solid #333;
+  object-fit: cover;
+}
+
+.rating { font-size: 1.5rem; margin: 10px 0; }
+
+.review-carousel {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.review-box {
+  border: 1px solid #333;
+  width: 100px;
+  height: 80px;
+  padding: 5px;
+}

@@ -1,0 +1,68 @@
+.admin-reg-container {
+  max-width: 850px;
+  margin: 10px auto;
+  border: 1px solid #333;
+  background: #fff;
+  padding: 20px;
+}
+
+.admin-reg-header {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 20px;
+}
+
+.user-profile { display: flex; align-items: center; gap: 10px; font-weight: bold; }
+
+.main-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+.field {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.field input {
+  padding: 5px;
+  border: 1px solid #333;
+}
+
+.status-toggle {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.toggle-switch {
+  width: 50px;
+  height: 25px;
+  background: #76b852; /* Verde del wireframe */
+  border-radius: 15px;
+  border: 1px solid #333;
+}
+
+.role-box {
+  border: 1px solid #333;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.btn-siguiente {
+  margin: 30px auto 0;
+  display: block;
+  padding: 8px 30px;
+  background: #fff;
+  border: 1px solid #333;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}

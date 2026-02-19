@@ -1,0 +1,39 @@
+import { Routes } from '@angular/router';
+import { Login } from './components/login/login';
+import { Recuperar } from './components/recuperar/recuperar';
+import { Reserva } from './components/reserva/reserva';
+import { Detalles } from './components/detalles/detalles';
+import { Alojamiento } from './components/alojamiento/alojamiento';
+import { Incidencias } from './components/incidencias/incidencias';
+import { Registro } from './components/registro/registro';
+import { BusquedaAlojamientoComponent } from './components/busqueda-alojamiento/busqueda-alojamiento';
+import { DetallesAlojamiento } from './components/detalles-alojamiento/detalles-alojamiento';
+import { Pago } from './components/pago/pago';
+import { MisReservas } from './components/mis-reservas/mis-reservas';
+import { TicketAlojamientoComponent } from './components/ticket-alojamiento/ticket-alojamiento';
+import { MisAlojamientos } from './components/mis-alojamientos/mis-alojamientos';
+import { GestionAlojamientoComponent } from './components/gestion-alojamiento/gestion-alojamiento';
+import { RegistroAdminComponent } from './components/registro-admin/registro-admin';
+import { PrivilegiosUsuarioComponent } from './components/privilegios-usuario/privilegios-usuario';
+import { GestionReservasComponent } from './components/gestion-reservas/gestion-reservas';
+
+export const routes: Routes = [
+  { path: 'login', component: Login },
+  { path: 'recuperar', component: Recuperar },
+  { path: 'reserva', component: Reserva },
+  { path: 'detalles', component: Detalles },
+  { path: 'alojamiento', component: Alojamiento },
+  { path: 'incidencias', component: Incidencias },
+  { path: 'registro', component: Registro },
+  { path: 'buscar', component: BusquedaAlojamientoComponent },
+  { path: 'detalles-alojamiento', component: DetallesAlojamiento },
+  { path: 'pago', component: Pago },
+  { path: 'mis-reservas', component: MisReservas },
+  { path: 'ticket', component: TicketAlojamientoComponent },
+  { path: 'mis-alojamientos', component: MisAlojamientos },
+  { path: 'gestion-disponibilidad', component: GestionAlojamientoComponent },
+  { path: 'registro-admin', component: RegistroAdminComponent },
+  { path: 'privilegios', component: PrivilegiosUsuarioComponent },
+  { path: 'gestion-reservas', component: GestionReservasComponent },
+  { path: '', redirectTo: 'login', pathMatch: 'full' }
+];

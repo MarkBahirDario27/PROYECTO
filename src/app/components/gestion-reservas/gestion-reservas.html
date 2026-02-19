@@ -1,0 +1,52 @@
+<div class="reservas-container">
+  <header class="header-gris">
+    <h1>Mis Reservas</h1>
+  </header>
+
+  <div class="lista-reservas">
+    <div class="reserva-card">
+      <div class="info">
+        <h3>Hotel Luna</h3>
+        <p>Playa Tropical</p>
+        <p>Del 12-01-2026 al 15-01-2026</p>
+      </div>
+      <button class="btn-cancelar">Cancelar</button>
+    </div>
+
+    <div class="reserva-card">
+      <div class="info">
+        <h3>Posada del Arte</h3>
+        <p>Montaña</p>
+        <p>Del 08-02-2026 al 12-02-2026</p>
+      </div>
+      <button class="btn-cancelar">Cancelar</button>
+    </div>
+
+    <div class="reserva-card">
+      <div class="info">
+        <h3>Hotel Natura</h3>
+        <p>Ciudad</p>
+        <p>Del 10-03-2026 al 15-03-2026</p>
+      </div>
+      <button class="btn-cancelar">Cancelar</button>
+    </div>
+  </div>
+
+  <div class="confirmar-cancelacion">
+    <h2>Cancelar Reserva</h2>
+    <div class="detalle-baja">
+      <div class="textos">
+        <h3>Hotel Luna</h3>
+        <p>Playa Tropical</p>
+        <p>Del 12-01-2026 al 15-01-2026</p>
+      </div>
+      <div class="acciones-baja">
+        <input type="text" placeholder="Motivo de cancelación..." class="input-motivo">
+        <div class="botones">
+          <button class="btn-volver">Volver</button>
+          <button class="btn-confirmar" (click)="confirmar()">Confirmar Cancelación</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

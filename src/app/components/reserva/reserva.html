@@ -1,0 +1,42 @@
+<div class="reserva-container">
+  <div class="left-column">
+    <h2>Selecciona la fecha</h2>
+    <div class="calendar-grid">
+      <div class="calendar-box" *ngFor="let i of [1,2,3,4]">
+        <img src="https://via.placeholder.com/150x150?text=Febrero+2026" alt="Calendario">
+      </div>
+    </div>
+    <button class="btn-confirmar">CONFIRMAR FECHAS</button>
+    
+    <div class="extra-info">
+      <h3>Puedes elegir otros paquetes</h3>
+      <p class="text-block">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor...</p>
+    </div>
+  </div>
+
+  <div class="right-column">
+    <div class="people-selector">
+      <label>Cantidad de personas</label>
+      <div class="counter">
+        <span>7</span>
+        <button>↓</button>
+        <button>↑</button>
+      </div>
+    </div>
+
+    <div class="card-resumen">
+      <div class="img-destino">
+        <img src="https://via.placeholder.com/250x150" alt="Destino">
+      </div>
+      <h3>Destino</h3>
+      <div class="detail-row">
+        <span>Días de estancia</span>
+        <input type="text" readonly value="______">
+      </div>
+      <p>Precio por noche: <strong>$40</strong></p>
+      <p>Extras: <strong>$15</strong></p>
+      
+      <button class="btn-reservar">✔️ RESERVAR AHORA</button>
+    </div>
+  </div>
+</div>

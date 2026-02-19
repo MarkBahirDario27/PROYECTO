@@ -1,0 +1,74 @@
+.main-container {
+  max-width: 900px;
+  margin: 20px auto;
+  border: 1px solid #333;
+  padding: 0;
+}
+
+.admin-header {
+  background: #ccc;
+  text-align: center;
+  padding: 10px;
+  border-bottom: 1px solid #333;
+}
+
+.table-section, .calendar-section { padding: 20px; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 30px;
+}
+
+th, td {
+  border: 1px solid #333;
+  padding: 10px;
+  text-align: left;
+}
+
+th { background: #eee; }
+
+.btn-edit {
+  border-radius: 10px;
+  border: 1px solid #333;
+  padding: 2px 15px;
+  background: #fff;
+}
+
+.calendar-header {
+  background: #eee;
+  padding: 5px;
+  border: 1px solid #333;
+  text-align: center;
+  font-weight: bold;
+}
+
+.horizontal-calendar {
+  border: 1px solid #333;
+  border-top: none;
+}
+
+.calendar-row {
+  display: flex;
+  border-bottom: 1px solid #333;
+}
+
+.day-cell {
+  flex: 1;
+  border-right: 1px solid #333;
+  padding: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 0.75rem;
+}
+
+.btn-save {
+  margin: 20px auto;
+  display: block;
+  background: #ccc;
+  border: 1px solid #333;
+  padding: 10px 30px;
+  border-radius: 10px;
+  font-weight: bold;
+}

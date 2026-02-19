@@ -1,0 +1,23 @@
+<div class="search-container">
+  <div class="search-header">
+    <h1>Búsqueda de alojamiento</h1>
+    <div class="search-bar">
+      <label>Destino:</label>
+      <input type="text" placeholder="Ingresar destino">
+      <button class="btn-buscar">BUSCAR</button>
+    </div>
+  </div>
+
+  <div class="results-section">
+    <h2>Resultados:</h2>
+    
+    <div class="hotel-card" *ngFor="let hotel of listaHoteles">
+      <div class="hotel-info">
+        <h3>{{ hotel.nombre }}</h3>
+        <p class="price">{{ hotel.precio }} por noche</p>
+        <span class="stars">{{ hotel.estrellas }}</span>
+      </div>
+      <button class="btn-detalles" routerLink="/detalles-alojamiento">Detalles</button>
+    </div>
+  </div>
+</div>

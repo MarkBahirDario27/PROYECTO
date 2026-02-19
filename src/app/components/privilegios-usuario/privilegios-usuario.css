@@ -1,0 +1,48 @@
+.privilegios-container {
+  max-width: 700px;
+  margin: 20px auto;
+  border: 1px solid #333;
+  background: #fff;
+}
+
+.admin-header {
+  display: flex;
+  justify-content: flex-end;
+  padding: 10px 20px;
+  font-weight: bold;
+}
+
+.content { padding: 0 40px 30px; }
+
+.scroll-box {
+  border: 1px solid #333;
+  height: 400px;
+  overflow-y: scroll; /* Barra lateral como en la captura */
+  padding: 10px;
+}
+
+.privilegio-item {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+  padding: 15px;
+  border: 1px solid #333;
+  margin-bottom: 10px;
+}
+
+.privilegio-item label p {
+  margin: 5px 0 0;
+  font-size: 0.8rem;
+  color: #666;
+}
+
+.btn-registrar {
+  display: block;
+  margin: 20px auto 0;
+  padding: 10px 40px;
+  background: #eee;
+  border: 1px solid #333;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}

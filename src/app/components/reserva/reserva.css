@@ -1,0 +1,53 @@
+.reserva-container {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 30px;
+  padding: 40px;
+  max-width: 1000px;
+  background: white;
+  border: 1px solid #ccc;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.btn-confirmar {
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: 1px solid #333;
+  background: white;
+  cursor: pointer;
+}
+
+.people-selector {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #eee;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.card-resumen {
+  border: 1px solid #333;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.img-destino img { width: 100%; border-radius: 5px; }
+
+.btn-reservar {
+  width: 100%;
+  padding: 12px;
+  background: #ddd;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 20px;
+}
